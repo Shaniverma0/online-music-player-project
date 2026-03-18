@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Online Music Player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="musicply.css">
+</head>
+
+<body>
+
+<header>
+  <img src="music.svg" alt="Music Player Logo" class="logo">
+  <h2>FEEL THE MUSIC</h2>
+  <img src="playlist.svg" alt="Playlist Icon" class="playlist-icon">
+</header>
+
+<main>
+
+<div class="left">
+
+<div class="image-song">
+  <img src="shani.jpg" alt="Song Cover" class="song-cover">
+</div>
+
+<div class="volume-control">
+  <img src="volume.svg" alt="Volume Icon" class="volume-icon">
+  <input type="range" min="0" max="100" value="50" class="volume-slider">
+</div>
+ 
+</div>
+
+<div class="right">
+  <div class="details">
+    <h3 class="song-name">Kar har naidan fateh</h3>
+    <h5 class="song-artist">Artist: Sukhwinder Singh</h5>
+  </div>
+  <input type="range" min="0" max="100" value="0" class="song-duration">
+  <div class="controles">
+    
+    <div class="pre-img">
+    <img src="previous.svg" alt="Previous Song" class="control-icon">
+    </div>
+    <div class="play-img">
+    <img src="play.svg" alt="Play/Pause" class="control-icon">
+    </div>
+    <div class="next-img">
+      <img src="next.svg" alt="Next Song" class="control-icon">
+    </div>
+  </div>
+
+</div>
+
+</main>
+<div class="playlist-panel">
+
+<h3>Playlist</h3>
+
+<ul class="playlist">
+
+<li data-index="0">
+<img src="shani.jpg">
+<span>Kar Har Maidan Fateh</span>
+</li>
+
+<li data-index="1">
+<img src="young-woman-with-sunglasses-black-t-shirt-pointing.jpg">
+<span>Satranga</span>
+</li>
+
+<li data-index="2">
+<img src="young-woman-drinking-coffee-night-street.jpg">
+<span>Pehle Bhi Main</span>
+</li>
+
+<li data-index="3">
+<img src="portrait-man-working-as-musician.jpg">
+<span>Jinda</span>
+</li>
+
+<li data-index="4">
+<img src="passionate-singer-red-dress.jpg">
+<span>This is the end</span>
+</li>
+
+<li data-index="5">
+<img src="passionate-black-male-singer-performing-against-red.jpg">
+<span>Cheri Cheri Lady</span>
+</li>
+
+<li data-index="6">
+<img src="obie-fernandez-q0LiwujUDQU-unsplash.jpg">
+<span>Gangsta's Paradise (SIXSENSE REMIX)</span>
+</li>
+
+<li data-index="7">
+<img src="front-view-young-male-playing-guitar-red-wall-band-singer-live-performance-musician-concert-color.jpg">
+<span>Sugar n Brownies Cover</span>
+</li>
+
+<li data-index="8">
+<img src="band-performing-studio.jpg">
+<span>Believer</span>
+</li>
+
+<li data-index="9">
+<img src="image1.jpg">
+<span>Happy Nation</span>
+</li>
+
+</ul>
+
+</div>
+<script src="musicply.js"></script>
+
+</body>
+</html>
